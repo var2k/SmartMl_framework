@@ -1,0 +1,48 @@
+Metadata-Version: 2.4
+Name: smartml
+Version: 0.0.1
+Summary: Simple, fast, and automatic machine learning for everyone.
+Home-page: url = https://github.com/var2k/smartml
+Author: N Shanmukh vardhan
+Author-email: Kisho <your_email@example.com>
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Intended Audience :: Developers
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: flake8; extra == "dev"
+
+# SmartML 🧠
+### Simple, Fast, and Automatic Machine Learning for Everyone
+
+SmartML is a lightweight open-source framework that makes machine learning easy.  
+It automatically detects your problem type (classification or regression),  
+preprocesses your data, trains multiple models, and picks the best one —  
+with just a few lines of Python.
+
+---
+
+## 🚀 Features
+- 🔍 Auto-detects ML task (classification/regression)
+- ⚙️ Automatic preprocessing (missing values, encoding, scaling)
+- 🤖 Trains multiple models and picks the best automatically
+- 📊 Generates quick performance reports
+- 💾 Saves trained models easily (`.pkl` format)
+- ⚡ Built on top of **scikit-learn**
+
+---
+
+## 🧩 Installation
+```bash
+pip install smartml
